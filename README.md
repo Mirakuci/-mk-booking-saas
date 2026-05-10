@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MK Booking SaaS
 
-## Getting Started
+Moderní rezervační systém pro služby a konzultace.
 
-First, run the development server:
+## 🚀 Live demo
+👉 https://tvoje-url.vercel.app
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 💻 Technologie
+- Next.js
+- TypeScript
+- Supabase
+- Tailwind CSS
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Funkce
+- online rezervace klientů
+- blokace obsazených termínů
+- přehledný admin panel
+- změna statusu rezervace (pending / confirmed / cancelled)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📸 Ukázka
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+![Booking UI](./public/preview.png)
 
-## Learn More
+## 🧠 O projektu
+Tento projekt simuluje reálný booking systém pro podnikatele a služby.  
+Cílem bylo vytvořit jednoduché, ale profesionální řešení s moderním UI a funkční databází.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👨‍💻 Autor
+Miroslav Kučera — MK Digital Studio

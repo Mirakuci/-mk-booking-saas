@@ -22,13 +22,17 @@ export async function createReservation(data: ReservationInput) {
     status: "pending",
   };
 
-  const result = await supabase.from("reservations").insert([payload]).select();
+  const { data: inserted, error } = await supabase
+    .from("reservations")
+    .insert([payload])
+    .select();
 
-  if (result.error) {
-    throw result.error;
+  if (error) {
+    console.error("Supabase insert error:", error);
+    throw error;
   }
 
-  return result.data;
+  return inserted;
 }
 
 export async function getBookedTimes(date: string) {
@@ -39,6 +43,7 @@ export async function getBookedTimes(date: string) {
     .in("status", ["pending", "confirmed"]);
 
   if (error) {
+    console.error("Supabase select error:", error);
     throw error;
   }
 
